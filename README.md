@@ -43,8 +43,8 @@ https://futureslearninghub.github.io/Voyage_Online/ (GitHub Pages, served from t
 
 ## Narration
 
-A strong, professional male narrator: ElevenLabs voice Brian
-(`nPczCjzI2devNBz1zQrb`), settings in `.github/tts.json`, levelled to -16 LUFS.
+A warm, bright, professional female narrator: ElevenLabs voice Bella
+(`hpp4J3VqNfWAUOO0d1Us`), settings in `.github/tts.json`, levelled to -16 LUFS.
 
 1. Add the `ELEVENLABS_API_KEY` repository secret (Settings > Secrets and variables > Actions).
 2. Run **Record narration with ElevenLabs** from the Actions tab (it also runs on any push that changes `narration-scripts.js`).

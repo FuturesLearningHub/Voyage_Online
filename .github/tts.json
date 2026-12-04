@@ -1,6 +1,6 @@
 {
-  "_note": "ElevenLabs narration, Brian, a strong, professional male narrator (ElevenLabs premade voice). The build workflow reads this file, generates every clip in narration-scripts.js, keeps the raw files in assets/audio/voyage/source, and writes loudness-matched clips to assets/audio/voyage. Only clips whose text or settings changed are regenerated.",
-  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "_note": "ElevenLabs narration, Bella, a warm, bright, professional female narrator (ElevenLabs premade voice). The build workflow reads this file, generates every clip in narration-scripts.js, keeps the raw files in assets/audio/voyage/source, and writes loudness-matched clips to assets/audio/voyage. Only clips whose text or settings changed are regenerated.",
+  "voice_id": "hpp4J3VqNfWAUOO0d1Us",
   "model_id": "eleven_multilingual_v2",
   "output_format": "mp3_44100_128",
   "voice_settings": {
